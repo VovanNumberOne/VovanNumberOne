@@ -1,16 +1,27 @@
-## Hi there 👋
+# Привет!
 
-<!--
-**VovanNumberOne/VovanNumberOne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я — промпт-инженер. Создаю ИИ-ассистентов, автоматизирую процессы и внедряю нейросети в рабочие задачи.
 
-Here are some ideas to get you started:
+Работаю как с зарубежными, так и с отечественными LLM (GigaChat, YandexGPT), подбирая модель под задачу и бюджет.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Направления работы
+
+- ИИ-ассистенты по базе знаний компании (RAG)
+- Автоматизация процессов: n8n, API-интеграции, связки с CRM и мессенджерами
+- Чат-боты
+- Мультимодальные решения: изображения, сканы документов, PDF, аудио
+
+## Стек и инструменты
+
+Python · OpenAI API · YandexGPT · GigaChat · ChromaDB · RAG · n8n · Flask
+
+## Проекты
+
+**[rag-assistant](https://github.com/VovanNumberOne/rag-assistant)** — ИИ-ассистент для ответов по базе знаний компании.
+- RAG: ответ генерируется на основе достоверных данных компании, без «галлюцинаций».
+- Кеширование повторяющихся запросов: быстрее ответ, ниже расходы на API, меньше нагрузка на сервер.
+- Локальное хранение базы знаний (ChromaDB).
+
+## Сейчас в работе
+
+- Собственный проект по парсингу.
