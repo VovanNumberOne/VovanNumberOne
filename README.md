@@ -13,7 +13,7 @@
 
 ## Стек и инструменты
 
-Python · OpenAI API · YandexGPT · GigaChat · ChromaDB · RAG · n8n · Flask
+Python · OpenAI API · YandexGPT · GigaChat · ChromaDB · RAG · n8n · Flask · Albato
 
 ## Проекты
 
