@@ -17,7 +17,7 @@ Python · OpenAI API · YandexGPT · GigaChat · ChromaDB · RAG · n8n · Flask
 
 ## Проекты
 
-**[rag-assistant](https://github.com/VovanNumberOne/rag-assistant)** — ИИ-ассистент для ответов по базе знаний компании.
+### [rag-assistant](https://github.com/VovanNumberOne/rag-assistant)** — ИИ-ассистент для ответов по базе знаний компании.
 - RAG: ответ генерируется на основе достоверных данных компании, без «галлюцинаций».
 - Кеширование повторяющихся запросов: быстрее ответ, ниже расходы на API, меньше нагрузка на сервер.
 - Локальное хранение базы знаний (ChromaDB).
